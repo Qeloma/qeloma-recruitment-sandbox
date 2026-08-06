@@ -1,0 +1,6 @@
+{
+  "name": "Recruitment Sandbox",
+  "description": "Generate polished LinkedIn job descriptions, 10-question behavioral scorecards, and visualize candidate pipeline velocity (Time-to-Hire) and source effectiveness with interactive D3 charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
